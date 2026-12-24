@@ -1,7 +1,7 @@
 mongodb-nodejs-casadocodigo
 ===========================
 
-MongoDB + NodeJS ( express + monk)
+MongoDB + NodeJS ( express + mongodb)
 --------------------------------------------
 
 * Database.....: *test*
@@ -41,9 +41,9 @@ git clone
 
 cd mongodb-nodejs-casadocodigo
 
-npm install 
+cd seriados && npm install && cd ..
 
-./sobe-nodejs
+./sobe-nodejs.sh
 ```
 
 
